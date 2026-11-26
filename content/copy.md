@@ -1,21 +1,21 @@
 # Union Auto Body — Site Copy
 
-> Items in `[BRACKETS]` still need real info from the shop.
+> Items in `[BRACKETS]` still need real info from the shop. Holiday hours may differ.
 > Reviews must be real (copied from Google/Yelp) — never write our own.
 
 ## SEO
 - **Title:** Union Auto Body | Collision Repair & Paint in San Jose, CA
-- **Meta description:** Family-owned auto body shop in San Jose. Insurance collision repair, refinishing, restoration and frame straightening. Get a free estimate today.
+- **Meta description:** Family-owned auto body shop in San Jose. Insurance collision repair, refinishing, restoration and frame straightening. Request an estimate today.
 
 ## Navbar
-- Logo · `[PHONE]` · button: **Free Estimate**
+- Logo · (408) 386-4369 · button: **Get an Estimate**
 
 ## 1. Hero (blueprint)
 - Eyebrow: `SAN JOSE, CA — COLLISION & PAINT`
 - Headline: **Built Back to Spec.**
 - Sub: Collision repair, refinishing and frame straightening — done right by a family shop San Jose trusts.
 - Primary button: **Show Us the Damage** → scrolls to Damage Selector
-- Secondary: Call `[PHONE]`
+- Secondary: Call (408) 386-4369
 
 ## 2. Trust strip
 - ★ 5.0 on Yelp
@@ -39,8 +39,8 @@ Heading: **What we fix.**
 ## 4. Damage Selector
 Section label: `DAMAGE REPORT`
 Heading: **Show us where it hurts.**
-Sub: Tap the damaged areas on the car, leave your number, and we'll call you back with a free estimate.
-(Component handles: form heading "Get a Free Estimate", button "Send My Estimate Request")
+Sub: Tap the damaged areas on the car, leave your number, and we'll call you back with an estimate.
+(Component handles: form heading "Request an Estimate", button "Send My Estimate Request")
 
 ## 5. Paint moment (scroll)
 - Heading: **From dented to showroom.**
@@ -51,7 +51,7 @@ Sub: Tap the damaged areas on the car, leave your number, and we'll call you bac
 Section label: `THE PROCESS`
 Heading: **Three steps. Zero stress.**
 
-- **01 — Estimate:** Stop by or send us your damage. We give you an honest, free estimate.
+- **01 — Estimate:** Stop by or send us your damage. We look it over and give you an honest estimate.
 - **02 — Repair:** We deal with your insurance and keep you updated while we work.
 - **03 — Pick Up:** Your car comes back looking like nothing ever happened.
 
@@ -69,9 +69,9 @@ Body: At Union Auto Body, you deal directly with the people fixing your car. `[O
 
 ## 9. Contact
 Heading: **Come see us.**
-- Address: 1712 Stone Ave, Ste 7, San Jose, CA 95125
-- Phone: `[PHONE]`
-- Hours: `[HOURS]`
+- Address: 1660 Almaden Expy, San Jose, CA 95125
+- Phone: (408) 386-4369
+- Hours: Mon, Tue, Thu 8:30 AM–6 PM · Wed, Fri 8:30 AM–7 PM · Sat 12:30–4 PM · Sun Closed
 - Google Maps embed + "Get Directions" button
 
 ## Footer

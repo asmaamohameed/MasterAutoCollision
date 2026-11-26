@@ -39,16 +39,31 @@ const labelOf = (id: string) => PARTS.find((p) => p.id === id)?.label ?? id
 
 type Status = "idle" | "sending" | "sent" | "error"
 
+interface Props {
+    accent: string
+    line: string
+    surface: string
+    text: string
+    muted: string
+    border: string
+    heading: string
+    buttonLabel: string
+    successMessage: string
+    formEndpoint: string
+    fontFamily: string
+    style?: CSSProperties
+}
+
 /**
  * Damage Selector — click damaged parts on the car, then send an estimate request.
  *
  * @framerSupportedLayoutWidth any
  * @framerSupportedLayoutHeight auto
  */
-export default function DamageSelector(props) {
+export default function DamageSelector(props: Props) {
     const {
         accent, line, surface, text, muted, border,
-        heading, buttonLabel, successMessage, formEndpoint, fontFamily,
+        heading, buttonLabel, successMessage, formEndpoint, fontFamily, style,
     } = props
 
     const [selected, setSelected] = useState<string[]>([])
@@ -94,7 +109,7 @@ export default function DamageSelector(props) {
     }
 
     return (
-        <div style={{ display: "flex", flexWrap: "wrap", gap: 40, width: "100%", color: text, fontFamily }}>
+        <div style={{ display: "flex", flexWrap: "wrap", gap: 40, width: "100%", color: text, fontFamily, ...style }}>
             {/* Car */}
             <div style={{ flex: "1 1 520px", minWidth: 0, display: "flex", flexDirection: "column", gap: 20 }}>
                 <div style={label}>
@@ -185,7 +200,7 @@ export default function DamageSelector(props) {
 }
 
 addPropertyControls(DamageSelector, {
-    heading: { type: ControlType.String, title: "Heading", defaultValue: "Get a Free Estimate" },
+    heading: { type: ControlType.String, title: "Heading", defaultValue: "Request an Estimate" },
     buttonLabel: { type: ControlType.String, title: "Button", defaultValue: "Send My Estimate Request" },
     successMessage: {
         type: ControlType.String, title: "Success",
@@ -197,7 +212,7 @@ addPropertyControls(DamageSelector, {
     },
     accent: { type: ControlType.Color, title: "Accent", defaultValue: "#E10600" },
     line: { type: ControlType.Color, title: "Lines", defaultValue: "#E8EEF5" },
-    surface: { type: ControlType.Color, title: "Car Fill", defaultValue: "#141414" },
+    surface: { type: ControlType.Color, title: "Car Fill", defaultValue: "#15171A" },
     text: { type: ControlType.Color, title: "Text", defaultValue: "#FFFFFF" },
     muted: { type: ControlType.Color, title: "Muted", defaultValue: "#9AA3AD" },
     border: { type: ControlType.Color, title: "Borders", defaultValue: "rgba(232,238,245,0.25)" },

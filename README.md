@@ -1,6 +1,8 @@
 # Union Auto Body — Website Assets
 
-One-page Framer site. This repo holds the assets built outside Framer.
+One-page Framer site (Framer project: "Communicative Guest"). This repo holds the assets built outside Framer.
+
+Shop: 1660 Almaden Expy, San Jose, CA 95125 · (408) 386-4369
 
 ## Files
 
