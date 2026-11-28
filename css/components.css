@@ -1,19 +1,39 @@
 /* Union Auto Body | Reusable components: forms, FAQ accordion */
 
-/* ---------- Lead forms ---------- */
-.card-form{background:#fff;color:var(--ink);border-radius:14px;padding:34px 30px;box-shadow:0 30px 80px rgba(0,0,0,.45);position:relative}
-.card-form::before{content:"";position:absolute;top:0;left:30px;right:30px;height:4px;background:var(--accent);border-radius:0 0 4px 4px}
-.card-form h2{font-size:34px;margin-bottom:6px}
-.card-form p.small{font-size:14.5px;color:var(--muted);margin-bottom:20px}
+/* ---------- Lead form (dark glass card, floating labels, service chips) ---------- */
+.card-form{--cf-line:rgba(255,255,255,.12);background:linear-gradient(160deg,rgba(28,31,36,.82),rgba(14,15,17,.9));color:#fff;border:1px solid var(--cf-line);border-radius:20px;padding:30px 28px 24px;box-shadow:0 30px 80px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.06);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);position:relative}
+.card-form::before{content:"";position:absolute;top:-1px;left:28px;width:72px;height:3px;background:var(--accent);border-radius:0 0 3px 3px}
+.cf-head{margin-bottom:20px}
+.cf-eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:11.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-2);margin-bottom:12px}
+.cf-dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(225,6,0,.22)}
+.card-form h2{font-size:32px;margin-bottom:6px;color:#fff}
+.card-form p.small{font-size:14.5px;color:var(--muted-dk)}
+.cf-chips{border:0;margin:0 0 18px;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.cf-chips legend{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-dk);margin-bottom:10px;padding:0}
+.cf-chips label{position:relative;cursor:pointer}
+.cf-chips input{position:absolute;opacity:0;width:1px;height:1px}
+.cf-chips span{display:inline-flex;align-items:center;padding:9px 15px;border-radius:40px;border:1px solid var(--cf-line);background:rgba(255,255,255,.04);font-size:14px;font-weight:600;color:#d4d8de;transition:background .2s,border-color .2s,color .2s}
+.cf-chips label:hover span{border-color:rgba(255,255,255,.3);color:#fff}
+.cf-chips input:checked+span{background:var(--accent);border-color:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(225,6,0,.35)}
+.cf-chips input:focus-visible+span{outline:2px solid var(--accent-2);outline-offset:2px}
 .fgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .fgrid .full{grid-column:1/-1}
-.field input,.field select,.field textarea{width:100%;font:inherit;font-size:15px;padding:13px 14px;border:1.5px solid #E2E4E8;border-radius:8px;background:#FAFAFB;color:var(--ink);transition:border-color .2s,background .2s}
-.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--accent);background:#fff}
-.field textarea{min-height:84px;resize:vertical}
-.card-form .btn{width:100%;justify-content:center;margin-top:4px}
+.field{position:relative}
+.field input,.field textarea{width:100%;font:inherit;font-size:15px;padding:22px 14px 8px;border:1px solid var(--cf-line,#E2E4E8);border-radius:12px;background:rgba(255,255,255,.05);color:#fff;transition:border-color .2s,background .2s,box-shadow .2s}
+.field label{position:absolute;left:15px;top:16px;font-size:15px;color:#9aa1ab;pointer-events:none;transition:top .18s,font-size .18s,color .18s;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:calc(100% - 30px)}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--accent);background:rgba(255,255,255,.08);box-shadow:0 0 0 4px rgba(225,6,0,.18)}
+.field input:focus+label,.field input:not(:placeholder-shown)+label,.field textarea:focus+label,.field textarea:not(:placeholder-shown)+label{top:7px;font-size:11.5px;color:var(--accent-2);letter-spacing:.02em}
+.field textarea{min-height:92px;resize:vertical}
+.card-form .btn{width:100%;justify-content:center;margin-top:4px;padding:17px 26px;border-radius:12px;box-shadow:0 12px 30px rgba(225,6,0,.4)}
+.cf-foot{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:14px;font-size:13px;color:var(--muted-dk)}
+.cf-foot i{color:var(--accent-2)}
+.cf-foot a{color:#fff;font-weight:600}
+.card-form .form-error{color:#ff8a80}
 .form-success{text-align:center;padding:30px 10px}
 .form-success i{font-size:44px;color:var(--accent);margin-bottom:14px}
-.form-success h3{font-size:30px;margin-bottom:8px}
+.form-success h3{font-size:30px;margin-bottom:8px;color:#fff}
+.form-success p{color:var(--muted-dk)}
+.form-success a{color:#fff}
 
 /* Spotlight: plays when a "Get my free estimate" link brings the form into view */
 .card-form::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0}

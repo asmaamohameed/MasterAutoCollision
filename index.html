@@ -191,26 +191,28 @@
       <!-- NOTE: replace YOUR_FORM_ID with the Formspree form ID before launch (see README) -->
       <form id="leadForm" name="estimate" method="POST" action="https://formspree.io/f/YOUR_FORM_ID">
         <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" hidden>
-        <h2>Repair estimate</h2>
-        <p class="small">Tell us what happened and we'll call you back.</p>
+        <div class="cf-head">
+          <span class="cf-eyebrow"><span class="cf-dot"></span>Repair estimate</span>
+          <h2>Tell us what happened</h2>
+          <p class="small">Leave your details and we'll call you back with next steps.</p>
+        </div>
+        <fieldset class="cf-chips">
+          <legend>What do you need?</legend>
+          <label><input type="radio" name="service" value="Collision repair" required><span>Collision</span></label>
+          <label><input type="radio" name="service" value="Paint &amp; refinishing"><span>Paint</span></label>
+          <label><input type="radio" name="service" value="Restoration"><span>Restoration</span></label>
+          <label><input type="radio" name="service" value="Frame straightening"><span>Frame</span></label>
+          <label><input type="radio" name="service" value="Not sure yet"><span>Not sure</span></label>
+        </fieldset>
         <div class="fgrid">
-          <div class="field"><input type="text" name="name" placeholder="Full name" autocomplete="name" required aria-label="Full name"></div>
-          <div class="field"><input type="tel" name="phone" placeholder="Phone number" autocomplete="tel" required aria-label="Phone number"></div>
-          <div class="field full"><input type="email" name="email" placeholder="Email address" autocomplete="email" required aria-label="Email address"></div>
-          <div class="field"><input type="text" name="vehicle" placeholder="Year / make / model" aria-label="Vehicle year, make and model"></div>
-          <div class="field">
-            <select name="service" required aria-label="Service needed">
-              <option value="">Service needed</option>
-              <option>Collision repair</option>
-              <option>Paint &amp; refinishing</option>
-              <option>Restoration</option>
-              <option>Frame straightening</option>
-              <option>Not sure yet</option>
-            </select>
-          </div>
-          <div class="field full"><textarea name="message" placeholder="What happened? Insurance company? (optional)" aria-label="Details"></textarea></div>
+          <div class="field"><input id="f-name" type="text" name="name" placeholder=" " autocomplete="name" required><label for="f-name">Full name</label></div>
+          <div class="field"><input id="f-phone" type="tel" name="phone" placeholder=" " autocomplete="tel" required><label for="f-phone">Phone number</label></div>
+          <div class="field full"><input id="f-email" type="email" name="email" placeholder=" " autocomplete="email" required><label for="f-email">Email address</label></div>
+          <div class="field full"><input id="f-vehicle" type="text" name="vehicle" placeholder=" "><label for="f-vehicle">Year / make / model</label></div>
+          <div class="field full"><textarea id="f-msg" name="message" placeholder=" "></textarea><label for="f-msg">What happened? Insurance company? (optional)</label></div>
           <div class="full"><button type="submit" class="btn btn-primary">Request my estimate <i class="ico"><svg aria-hidden="true"><use href="#i-arrow-right"/></svg></i></button></div>
         </div>
+        <p class="cf-foot"><i class="ico"><svg aria-hidden="true"><use href="#i-phone"/></svg></i> Prefer to talk? Call <a href="tel:+14083864369">(408) 386-4369</a></p>
         <p class="form-error" id="formError" hidden>We couldn't send that. Please call us at <a href="tel:+14083864369">(408) 386-4369</a>.</p>
       </form>
       <div class="form-success" id="formSuccess" hidden>

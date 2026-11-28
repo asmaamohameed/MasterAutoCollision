@@ -18,7 +18,7 @@ window.Union.formSpotlight = {
     var timer = null;
 
     function focusFirstField() {
-      var field = card.querySelector('input:not([type="hidden"]):not([name="bot-field"])');
+      var field = card.querySelector('input:not([type="hidden"]):not([hidden]):not([type="radio"])');
       if (field) field.focus({ preventScroll: true });
     }
 
