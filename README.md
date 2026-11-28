@@ -1,33 +1,49 @@
-# Union Auto Body — Website Assets
+# Union Auto Body Website
 
-One-page Framer site (Framer project: "Communicative Guest"). This repo holds the assets built outside Framer.
+Marketing site for Union Auto Body, 1660 Almaden Expy, San Jose, CA 95125 · (408) 386-4369.
+Static site (plain HTML, CSS and JavaScript, no build step). Works on Vercel or any regular host.
+Built on the same structure as the Claro Auto Body site, with Union's logo, red/charcoal colors and the Anton / Inter / JetBrains Mono fonts.
 
-Shop: 1660 Almaden Expy, San Jose, CA 95125 · (408) 386-4369
+## Structure
 
-## Files
+```
+index.html              Markup (SEO head + JSON-LD, sections, gallery, SVG icon sprite)
+404.html                Not-found page
+css/
+  base.css              Design tokens (colors, fonts), reset, typography, buttons
+  layout.css            Progress bar, header + nav, mobile menu, footer, floating call button
+  components.css        Estimate form, FAQ accordion, before/after slider, lightbox
+  sections.css          Hero, services, process, gallery, reviews, contact
+  responsive.css        Breakpoints: 1279px (nav), 1080px (tablet), 720px (mobile)
+js/
+  modules/              One small module per feature, each exposes init()
+  main.js               Starts every module, isolated so one error can't break the page
+images/
+  logo.svg              Header/footer logo
+  hero.jpg              Hero background
+  before-after/         Before/after pairs (name-before.jpg, name-after.jpg)
+  work/                 "Around the shop" gallery photos
+brand/, blueprint/, framer/, content/   Design assets from the Framer version (not used by the site)
+```
 
-| Path | What it is |
-|---|---|
-| `brand/logo-on-dark.svg` | Main logo (red wordmark, wheel as the "O", white subtitle) |
-| `brand/logo-on-light.svg` | Same logo with dark subtitle |
-| `brand/logo-mark.svg` | Wheel icon only — favicon / social |
-| `blueprint/car-side-blueprint.svg` | Hero car with callouts + dimension lines |
-| `blueprint/car-side-lines.svg` | Same car, lines only (no labels) |
-| `blueprint/car-side-painted.svg` | Same car filled red — for the scroll "paint" effect |
-| `blueprint/car-top-parts.svg` | Top view split into 15 parts (reference for the selector) |
-| `blueprint/grid-tile.svg` | 80×80 blueprint grid, use as repeating background |
-| `framer/DamageSelector.tsx` | Framer code component (click parts + estimate form) |
-| `content/copy.md` | All site text, section by section |
+## Page sections
 
-## Using in Framer
+Hero with estimate form, Services, Process, Our work (before/after sliders + gallery), Reviews (real Google reviews, continuous loop), FAQ, Contact with map.
 
-**SVGs:** drag into the canvas. Grid: set as page/section background image, fill = Tile.
+## Before launch
 
-**Paint effect:** stack `car-side-lines.svg` over `car-side-painted.svg` (same size/position) and fade or clip the painted one in with a scroll transform.
+1. **Form:** create a free form at formspree.io and replace `YOUR_FORM_ID` in the form `action` in `index.html`. Until then the form shows a "please call us" message instead of sending.
+2. **Email:** in the Contact section, replace `EMAIL_HERE` (twice) and remove `hidden` from that row.
+3. **Domain:** replace `unionautobody.com` with the real domain in `index.html` (canonical, Open Graph, JSON-LD), `sitemap.xml` and `robots.txt`.
+4. Hours may differ on holidays; update `index.html` (contact, footer, FAQ, JSON-LD) if they change.
 
-**DamageSelector:**
-1. Assets → Code → New Component → name it `DamageSelector` → paste the file.
-2. Drop it on the canvas, width Fill.
-3. Set **Form Endpoint** in the properties panel (e.g. a free Formspree form URL `https://formspree.io/f/xxxx`). Submissions arrive by email with a `damaged_parts` field.
+## Editing
 
-Runs fully in the browser — no server needed.
+- **Gallery photos:** tiles are plain HTML inside `#galleryGrid`. The grid is 4 columns and fills with no gaps with 1 `big` tile plus 2, 6 or 10 `tall` tiles (currently 1 + 6).
+- **Before/after pairs:** add both photos to `images/before-after/` and copy one `<figure class="ba-card">`. Use `ba-card--square` (current), `ba-card--wide` or `ba-card--tall`.
+- **Reviews:** copied word for word from Google. Add a review by copying one `<article class="t-card">`.
+- **Colors and fonts:** CSS variables at the top of `css/base.css`.
+
+## Deploying to Vercel
+
+Import the GitHub repo on vercel.com/new. No build settings needed (framework: Other, output: root).
