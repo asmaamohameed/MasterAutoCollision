@@ -94,18 +94,21 @@
 .stars{display:inline-flex;gap:3px;color:#FFB400;font-size:18px}
 .rating-pill{display:inline-flex;align-items:center;gap:14px;background:#fff;border-radius:40px;padding:12px 22px;box-shadow:var(--shadow-sm);font-size:15px;color:var(--muted)}
 .rating-pill b{color:var(--ink)}
-.reviews{position:relative;overflow:hidden;margin:0 -24px;padding:6px 0 18px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.reviews{position:relative;overflow:hidden;margin:-14px -24px -26px;padding:20px 0 50px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
 .reviews__track{--gap:22px;display:flex;align-items:stretch;gap:var(--gap);width:max-content;padding:0 24px}
 .reviews__track.is-looping{animation:reviewsLoop var(--duration,40s) linear infinite}
 .reviews:hover .reviews__track,.reviews:focus-within .reviews__track{animation-play-state:paused}
 @keyframes reviewsLoop{to{transform:translateX(calc(-50% - var(--gap) / 2))}}
-.t-card{flex:none;width:380px;background:#fff;border-radius:14px;padding:30px;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;gap:18px}
-.t-card blockquote{font-size:16.5px;line-height:1.6;flex:1}
-.t-person{display:flex;gap:12px;align-items:center;line-height:1.35}
-.avatar{width:42px;height:42px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-weight:700;font-size:16px;flex:none}
-.t-who{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:var(--muted)}
-.t-who b{color:var(--ink)}
-.t-who i{font-size:18px}
+.reviews__track{align-items:flex-start}
+.t-card{flex:none;width:360px;background:#fff;border-radius:20px;padding:28px 28px 26px;box-shadow:0 18px 50px rgba(14,15,17,.08);display:flex;flex-direction:column;gap:20px}
+.t-top{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.t-person{display:flex;gap:12px;align-items:center}
+.t-person b{font-size:16px;color:var(--ink)}
+.avatar{width:44px;height:44px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:700;font-size:16px;flex:none}
+.t-quote{width:26px;height:19px;flex:none;fill:var(--accent)}
+.t-card blockquote{font-size:15.5px;line-height:1.6;font-style:italic;color:var(--muted)}
+.t-foot{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--ink)}
+.t-foot i{font-size:16px;color:var(--muted)}
 @media(prefers-reduced-motion:reduce){.reviews{overflow-x:auto}}
 .review-cta{margin-top:26px;font-size:14.5px;color:var(--muted);text-align:center}
 .review-cta a{color:var(--accent-dk);font-weight:700}

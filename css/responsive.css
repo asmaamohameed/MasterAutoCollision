@@ -57,6 +57,7 @@
   .svc-grid,.fcols{grid-template-columns:1fr}
   .reviews__track{--gap:14px}
   .t-card{width:290px;padding:24px}
+  .t-card blockquote{font-size:15px}
   .rating-pill{font-size:13.5px;padding:10px 16px;gap:10px}
   .rating-pill .stars{font-size:15px}
   .fgrid{grid-template-columns:1fr}
