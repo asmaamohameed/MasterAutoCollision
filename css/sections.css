@@ -48,14 +48,14 @@
 .svc2{text-align:center;display:flex;flex-direction:column;align-items:center}
 .svc2__ring{width:200px;height:200px;border-radius:50%;padding:10px;background:#EEEFF1;transition:background .3s,transform .3s;margin-bottom:26px}
 .svc2__ring img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:4px solid #fff;display:block}
-.svc2 h3{font-family:var(--body);text-transform:none;font-weight:700;font-size:21px;letter-spacing:0;color:var(--ink);margin-bottom:12px}
+.svc2 h3{font-size:26px;color:var(--ink);margin-bottom:12px}
 .svc2 p{color:var(--muted);font-size:15px;line-height:1.6;max-width:30ch;margin-bottom:22px}
 .svc2__btn{margin-top:auto}
 .svc2:hover .svc2__ring{background:var(--accent)}
 .svc2:hover .svc2__btn{background:var(--accent);border-color:var(--accent);color:#fff}
 
 /* ---------- Process ---------- */
-.process{background:var(--paper)}
+.process{background:var(--cream)}
 .steps{list-style:none;margin:56px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
 .step{border-top:3px solid var(--line);padding-top:26px}
 .step:first-child{border-color:var(--accent)}
@@ -79,6 +79,9 @@
 .bento__tile:hover .bento__zoom,.bento__tile:focus-visible .bento__zoom{transform:scale(1);opacity:1}
 .bento__caption{position:absolute;left:22px;bottom:20px;right:80px;z-index:2;color:#d4d8de;font-size:14px;text-align:left;line-height:1.4}
 .bento__caption b{display:block;font-family:var(--disp);font-size:30px;font-weight:400;text-transform:uppercase;color:#fff;line-height:1;margin-bottom:6px}
+.bento__item--tall .bento__caption{left:16px;bottom:16px;right:70px;font-size:13px}
+.bento__item--tall .bento__caption b{font-size:22px}
+.bento__tile::after{opacity:.85}
 .bento__tile.is-failed{cursor:default}
 .bento__tile.is-failed img{display:none}
 .bento__tile.is-failed::before{content:"Union Auto Body photo";position:absolute;inset:auto 0 50% 0;z-index:2;text-align:center;color:rgba(255,255,255,.7);font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
@@ -103,7 +106,7 @@
 
 /* ---------- Testimonials (carousel) ---------- */
 .testi{background:var(--cream)}
-.stars{display:inline-flex;gap:3px;color:#FFB400;font-size:18px}
+.stars{display:inline-flex;gap:3px;color:var(--accent);font-size:18px}
 .rating-pill{display:inline-flex;align-items:center;gap:14px;background:#fff;border-radius:40px;padding:12px 22px;box-shadow:var(--shadow-sm);font-size:15px;color:var(--muted)}
 .rating-pill b{color:var(--ink)}
 .reviews{position:relative;overflow:hidden;margin:-14px -24px -26px;padding:20px 0 50px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
@@ -116,7 +119,7 @@
 .t-top{display:flex;justify-content:space-between;align-items:center;gap:16px}
 .t-person{display:flex;gap:12px;align-items:center}
 .t-person b{font-size:16px;color:var(--ink)}
-.avatar{width:44px;height:44px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:700;font-size:16px;flex:none}
+.avatar{width:44px;height:44px;border-radius:50%;background:#FDE8E7;color:var(--accent-dk);display:grid;place-items:center;font-weight:700;font-size:16px;flex:none}
 .t-quote{width:26px;height:19px;flex:none;fill:var(--accent)}
 .t-card blockquote{font-size:15.5px;line-height:1.6;font-style:italic;color:var(--muted)}
 .t-foot{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--ink)}

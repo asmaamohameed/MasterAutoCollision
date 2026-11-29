@@ -51,10 +51,10 @@
   .hero-bg,.hero-scrim{bottom:auto;height:100svh}
   .hero-scrim{background:linear-gradient(180deg,rgba(11,12,14,.5) 0%,rgba(11,12,14,.25) 28%,rgba(11,12,14,.8) 60%,var(--ink) 100%)}
   .hero > .wrap{padding-top:0;padding-bottom:40px;gap:36px}
-  .hero-copy{min-height:calc(100svh - 64px);display:flex;flex-direction:column;justify-content:flex-end;align-items:center;text-align:center;padding-bottom:28px}
+  .hero-copy{min-height:calc(100svh - 64px);display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;text-align:left;padding-bottom:28px}
   .hero h1{font-size:clamp(44px,13vw,58px);line-height:.98}
   .logo img{height:38px}
-  .hero-sub{font-size:16.5px;line-height:1.55;margin:16px auto 26px;max-width:34ch}
+  .hero-sub{font-size:16.5px;line-height:1.55;margin:16px 0 26px;max-width:34ch}
   .hero-list,.hero-trust,.hero-ctas .btn-ghost{display:none}
   .hero-ctas{width:100%}
   .float-call{opacity:0;transform:translateY(16px) scale(.9);pointer-events:none;transition:opacity .3s,transform .3s}

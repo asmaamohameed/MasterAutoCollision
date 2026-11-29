@@ -49,7 +49,7 @@
 .flip__back .flip__num{color:rgba(255,255,255,.75)}
 .flip__q{flex:1;font-family:var(--disp);font-size:30px;line-height:1.05;text-transform:uppercase;color:#fff}
 .flip__a{flex:1;font-size:16.5px;line-height:1.6}
-.flip__hint{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;color:var(--muted-dk)}
+.flip__hint{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;color:#B5BBC4}
 .flip__hint i{transition:transform .25s}
 .flip:hover .flip__front .flip__hint i{transform:translateX(4px)}
 .flip__back .flip__hint{color:rgba(255,255,255,.8)}
