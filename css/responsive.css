@@ -11,7 +11,8 @@
   .ba-card figcaption{margin-bottom:18px}
   .ba-card--wide .ba{height:auto;aspect-ratio:16/9}
   .bento{grid-auto-rows:150px}
-  .hero > .wrap,.contact .wrap,.faq-wrap{grid-template-columns:1fr}
+  .hero > .wrap,.contact .wrap{grid-template-columns:1fr}
+  .flip-grid{grid-template-columns:1fr 1fr}
   .steps{gap:20px}
   .hero h1{font-size:72px}
   .hero .card-form{max-width:560px}
@@ -20,6 +21,9 @@
 @media(max-width:720px){
   .ba-grid,.ba-grid--two{grid-template-columns:1fr}
   .steps{grid-template-columns:1fr;gap:36px}
+  .flip-grid{grid-template-columns:1fr;gap:16px}
+  .flip__inner{min-height:230px}
+  .flip__q{font-size:26px}
   .ba-card--wide{grid-column:auto}
   .ba-card--wide .ba{aspect-ratio:3/2}
   .ba-block{margin-bottom:48px}

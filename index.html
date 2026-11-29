@@ -415,18 +415,37 @@
   </div>
 </section>
 
-<!-- FAQ -->
+<!-- FAQ: flip cards, js/modules/faq.js toggles them -->
 <section class="faq dark pad" id="faq">
-  <div class="wrap faq-wrap">
-    <div>
-      <span class="label reveal">FAQ</span>
-      <h2 class="h2 reveal">Questions we hear every week</h2>
-      <p class="lead reveal">Don't see yours? Call <a href="tel:+14083864369" class="link-accent-light">(408) 386-4369</a> and ask.</p>
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="label reveal">FAQ</span>
+        <h2 class="h2 reveal">Questions we hear every week</h2>
+      </div>
+      <div class="section-head__side reveal">
+        <p class="lead">Tap a card to see the answer. Don't see yours? Call <a href="tel:+14083864369" class="link-accent-light">(408) 386-4369</a> and ask.</p>
+      </div>
     </div>
-    <div class="reveal">
-      <div class="faq-item open"><button class="faq-q">Do I have to use the shop my insurance company recommends? <i class="ico"><svg aria-hidden="true"><use href="#i-plus"/></svg></i></button><div class="faq-a"><p>No. In California you can choose where your car is repaired. Bring it to Union Auto Body and we'll work with your insurance company directly.</p></div></div>
-      <div class="faq-item"><button class="faq-q">How long will my repair take? <i class="ico"><svg aria-hidden="true"><use href="#i-plus"/></svg></i></button><div class="faq-a"><p>It depends on the damage and the parts. We give you a time estimate with your quote and keep you posted if anything changes.</p></div></div>
-      <div class="faq-item"><button class="faq-q">What are your hours? <i class="ico"><svg aria-hidden="true"><use href="#i-plus"/></svg></i></button><div class="faq-a"><p>Monday, Tuesday and Thursday 8:30 AM to 6 PM. Wednesday and Friday 8:30 AM to 7 PM. Saturday 12:30 PM to 4 PM. Closed Sunday. Holiday hours may differ, so call ahead.</p></div></div>
+    <div class="flip-grid">
+      <button class="flip reveal" type="button" aria-pressed="false">
+        <span class="flip__inner">
+          <span class="flip__face flip__front"><span class="flip__num">Q.01</span><span class="flip__q">Do I have to use the shop my insurance company recommends?</span><span class="flip__hint">Tap to see the answer <i class="ico"><svg aria-hidden="true"><use href="#i-arrow-right"/></svg></i></span></span>
+          <span class="flip__face flip__back"><span class="flip__num">A.01</span><span class="flip__a">No. In California you can choose where your car is repaired. Bring it to Union Auto Body and we'll work with your insurance company directly.</span><span class="flip__hint">Tap to flip back</span></span>
+        </span>
+      </button>
+      <button class="flip reveal" type="button" aria-pressed="false">
+        <span class="flip__inner">
+          <span class="flip__face flip__front"><span class="flip__num">Q.02</span><span class="flip__q">How long will my repair take?</span><span class="flip__hint">Tap to see the answer <i class="ico"><svg aria-hidden="true"><use href="#i-arrow-right"/></svg></i></span></span>
+          <span class="flip__face flip__back"><span class="flip__num">A.02</span><span class="flip__a">It depends on the damage and the parts. We give you a time estimate with your quote and keep you posted if anything changes.</span><span class="flip__hint">Tap to flip back</span></span>
+        </span>
+      </button>
+      <button class="flip reveal" type="button" aria-pressed="false">
+        <span class="flip__inner">
+          <span class="flip__face flip__front"><span class="flip__num">Q.03</span><span class="flip__q">What are your hours?</span><span class="flip__hint">Tap to see the answer <i class="ico"><svg aria-hidden="true"><use href="#i-arrow-right"/></svg></i></span></span>
+          <span class="flip__face flip__back"><span class="flip__num">A.03</span><span class="flip__a">Monday, Tuesday and Thursday 8:30 AM to 6 PM. Wednesday and Friday 8:30 AM to 7 PM. Saturday 12:30 PM to 4 PM. Closed Sunday. Holiday hours may differ, so call ahead.</span><span class="flip__hint">Tap to flip back</span></span>
+        </span>
+      </button>
     </div>
   </div>
 </section>

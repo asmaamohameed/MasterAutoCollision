@@ -1,23 +1,16 @@
 /**
- * FAQ accordion. Items with class "open" start expanded.
+ * FAQ flip cards. Clicking a card (or Enter/Space, since it is a button)
+ * turns it over to show the answer; clicking again turns it back.
  */
 window.Union = window.Union || {};
 
 window.Union.faq = {
   init: function () {
-    document.querySelectorAll('.faq-item').forEach(function (item) {
-      var question = item.querySelector('.faq-q');
-      var answer = item.querySelector('.faq-a');
-      if (!question || !answer) return;
-
-      function set(open) {
-        item.classList.toggle('open', open);
-        question.setAttribute('aria-expanded', open ? 'true' : 'false');
-        answer.style.maxHeight = open ? answer.scrollHeight + 'px' : '0px';
-      }
-
-      set(item.classList.contains('open'));
-      question.addEventListener('click', function () { set(!item.classList.contains('open')); });
+    document.querySelectorAll('.flip').forEach(function (card) {
+      card.addEventListener('click', function () {
+        var flipped = card.classList.toggle('is-flipped');
+        card.setAttribute('aria-pressed', flipped ? 'true' : 'false');
+      });
     });
   }
 };
