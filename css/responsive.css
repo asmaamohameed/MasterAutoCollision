@@ -13,6 +13,7 @@
   .bento{grid-auto-rows:150px}
   .hero > .wrap,.contact .wrap{grid-template-columns:1fr}
   .flip-grid{grid-template-columns:1fr 1fr}
+  .svc2-grid{grid-template-columns:1fr 1fr}
   .steps{gap:20px}
   .hero h1{font-size:72px}
   .hero .card-form{max-width:560px}
@@ -22,6 +23,9 @@
   .ba-grid,.ba-grid--two{grid-template-columns:1fr}
   .steps{grid-template-columns:1fr;gap:36px}
   .flip-grid{grid-template-columns:1fr;gap:16px}
+  .svc2-grid{grid-template-columns:1fr;gap:48px}
+  .services2__title{font-size:38px;margin-bottom:40px}
+  .svc2__ring{width:180px;height:180px}
   .flip__inner{min-height:230px}
   .flip__q{font-size:26px}
   .ba-card--wide{grid-column:auto}
