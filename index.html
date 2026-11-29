@@ -192,7 +192,7 @@
 
     <div class="card-form" id="heroForm">
       <!-- NOTE: replace YOUR_FORM_ID with the Formspree form ID before launch (see README) -->
-      <form id="leadForm" name="estimate" method="POST" action="https://formspree.io/f/YOUR_FORM_ID">
+      <form id="leadForm" name="estimate" method="POST" enctype="multipart/form-data" action="https://formspree.io/f/YOUR_FORM_ID">
         <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" hidden>
         <div class="cf-head">
           <span class="cf-eyebrow">Repair estimate</span>
@@ -202,9 +202,15 @@
         <div class="fgrid">
           <div class="field"><input id="f-name" type="text" name="name" placeholder=" " autocomplete="name" required><label for="f-name">Full name</label></div>
           <div class="field"><input id="f-phone" type="tel" name="phone" placeholder=" " autocomplete="tel" required><label for="f-phone">Phone number</label></div>
-          <div class="field full"><input id="f-email" type="email" name="email" placeholder=" " autocomplete="email" required><label for="f-email">Email address</label></div>
+          <div class="field full"><input id="f-email" type="email" name="email" placeholder=" " autocomplete="email"><label for="f-email">Email (optional)</label></div>
           <div class="field full"><input id="f-vehicle" type="text" name="vehicle" placeholder=" "><label for="f-vehicle">Year / make / model</label></div>
           <div class="field full"><textarea id="f-msg" name="message" placeholder=" "></textarea><label for="f-msg">What happened? Insurance company? (optional)</label></div>
+          <div class="full upload">
+            <input id="f-photos" class="upload__input" type="file" name="photos" accept="image/*" multiple>
+            <label for="f-photos" class="upload__drop"><i class="ico"><svg aria-hidden="true"><use href="#i-camera"/></svg></i><span class="upload__text"><b>Add photos of the damage</b><small>Optional, up to 5. Helps us quote faster.</small></span><span class="upload__btn">Browse</span></label>
+            <ul class="upload__list" id="photoList" hidden></ul>
+            <p class="upload__note" id="photoNote" hidden></p>
+          </div>
           <div class="full"><button type="submit" class="btn btn-primary">Request my estimate <i class="ico"><svg aria-hidden="true"><use href="#i-arrow-right"/></svg></i></button></div>
         </div>
         <p class="cf-foot"><i class="ico"><svg aria-hidden="true"><use href="#i-phone"/></svg></i> Prefer to talk? Call <a href="tel:+14083864369">(408) 386-4369</a></p>
@@ -228,19 +234,19 @@
 
     <div class="svc-grid">
       <article class="svc reveal">
-        <div class="imgwrap"><svg class="art" viewBox="0 0 600 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="600" height="260" fill="#111317"/><circle cx="430" cy="210" r="220" fill="#E10600" opacity=".16"/><path d="M0 222H600" stroke="rgba(255,255,255,.07)"/><use href="#car-art" x="90" y="60" width="440" height="162"/></svg><img src="images/work/hrv-side.jpg" alt="Gray Honda HR-V repaired at Union Auto Body" width="657" height="775" loading="lazy" decoding="async"></div>
+        <div class="imgwrap"><svg class="art" viewBox="0 0 600 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="600" height="260" fill="#111317"/><circle cx="430" cy="210" r="220" fill="#E10600" opacity=".16"/><path d="M0 222H600" stroke="rgba(255,255,255,.07)"/><use href="#car-art" x="90" y="60" width="440" height="162"/></svg><img src="images/services/collision.jpg" alt="Torn front fender and creased door on a silver Toyota Highlander" width="480" height="320" loading="lazy" decoding="async"></div>
         <div class="svc-body"><div class="svc-badge"><i class="ico"><svg aria-hidden="true"><use href="#i-car-front"/></svg></i></div><h3>Collision repair</h3><p>Insurance claims handled start to finish. Bumpers, panels and structure put back to how the car looked and drove before the accident.</p></div>
       </article>
       <article class="svc reveal">
-        <div class="imgwrap"><svg class="art" viewBox="0 0 600 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="600" height="260" fill="#111317"/><circle cx="430" cy="210" r="220" fill="#E10600" opacity=".16"/><path d="M0 222H600" stroke="rgba(255,255,255,.07)"/><use href="#car-art" x="90" y="60" width="440" height="162"/></svg><img src="images/work/jeep.jpg" alt="Red Jeep Grand Cherokee with a glossy fresh paint finish" width="890" height="860" loading="lazy" decoding="async"></div>
+        <div class="imgwrap"><svg class="art" viewBox="0 0 600 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="600" height="260" fill="#111317"/><circle cx="430" cy="210" r="220" fill="#E10600" opacity=".16"/><path d="M0 222H600" stroke="rgba(255,255,255,.07)"/><use href="#car-art" x="90" y="60" width="440" height="162"/></svg><img src="images/services/paint.jpg" alt="Door in primer with masking tape, ready for paint" width="560" height="373" loading="lazy" decoding="async"></div>
         <div class="svc-body"><div class="svc-badge"><i class="ico"><svg aria-hidden="true"><use href="#i-spray-can"/></svg></i></div><h3>Paint &amp; refinishing</h3><p>Scratches, scuffs and full panels painted to your car's factory color, blended so you can't see where the repair ends.</p></div>
       </article>
       <article class="svc reveal">
-        <div class="imgwrap"><svg class="art" viewBox="0 0 600 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="600" height="260" fill="#111317"/><circle cx="430" cy="210" r="220" fill="#E10600" opacity=".16"/><path d="M0 222H600" stroke="rgba(255,255,255,.07)"/><use href="#car-art" x="90" y="60" width="440" height="162"/></svg><img src="images/work/galant.jpg" alt="White Mitsubishi Galant outside the Union Auto Body shop" width="952" height="775" loading="lazy" decoding="async"></div>
+        <div class="imgwrap"><svg class="art" viewBox="0 0 600 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="600" height="260" fill="#111317"/><circle cx="430" cy="210" r="220" fill="#E10600" opacity=".16"/><path d="M0 222H600" stroke="rgba(255,255,255,.07)"/><use href="#car-art" x="90" y="60" width="440" height="162"/></svg><img src="images/services/restoration.jpg" alt="Glossy red front end of a restored Jeep Grand Cherokee" width="830" height="553" loading="lazy" decoding="async"></div>
         <div class="svc-body"><div class="svc-badge"><i class="ico"><svg aria-hidden="true"><use href="#i-sparkles"/></svg></i></div><h3>Restoration</h3><p>Classic or daily driver: dents, rust and faded paint brought back to life, panel by panel.</p></div>
       </article>
       <article class="svc reveal">
-        <div class="imgwrap"><svg class="art" viewBox="0 0 600 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="600" height="260" fill="#111317"/><circle cx="430" cy="210" r="220" fill="#E10600" opacity=".16"/><path d="M0 222H600" stroke="rgba(255,255,255,.07)"/><use href="#car-art" x="90" y="60" width="440" height="162"/></svg><img src="images/work/durango-finished.jpg" alt="Black Dodge Durango with a straight, glossy front end after repair" width="924" height="857" loading="lazy" decoding="async"></div>
+        <div class="imgwrap"><svg class="art" viewBox="0 0 600 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="600" height="260" fill="#111317"/><circle cx="430" cy="210" r="220" fill="#E10600" opacity=".16"/><path d="M0 222H600" stroke="rgba(255,255,255,.07)"/><use href="#car-art" x="90" y="60" width="440" height="162"/></svg><img src="images/services/frame.jpg" alt="Dodge Durango with a crushed hood and front end damage" width="777" height="518" loading="lazy" decoding="async"></div>
         <div class="svc-body"><div class="svc-badge"><i class="ico"><svg aria-hidden="true"><use href="#i-car"/></svg></i></div><h3>Frame straightening</h3><p>Precise measuring and pulling so your car tracks straight, drives safe and wears its tires evenly again.</p></div>
       </article>
     </div>
@@ -262,25 +268,25 @@
     </div>
     <div class="svc2-grid">
       <article class="svc2 reveal">
-        <div class="svc2__ring"><img src="images/work/hrv-side.jpg" alt="Gray Honda HR-V repaired at Union Auto Body" width="400" height="400" loading="lazy" decoding="async"></div>
+        <div class="svc2__ring"><img src="images/services/collision.jpg" alt="Torn front fender and creased door on a silver Toyota Highlander" width="400" height="400" loading="lazy" decoding="async"></div>
         <h3>Collision repair</h3>
         <p>Insurance claims handled start to finish, put back to how the car looked and drove before.</p>
         <a class="btn btn-outline svc2__btn" href="#heroForm">Get an estimate <i class="ico"><svg aria-hidden="true"><use href="#i-arrow-right"/></svg></i></a>
       </article>
       <article class="svc2 reveal">
-        <div class="svc2__ring"><img src="images/work/jeep.jpg" alt="Red Jeep Grand Cherokee with a glossy fresh paint finish" width="400" height="400" loading="lazy" decoding="async"></div>
+        <div class="svc2__ring"><img src="images/services/paint.jpg" alt="Door in primer with masking tape, ready for paint" width="400" height="400" loading="lazy" decoding="async"></div>
         <h3>Paint &amp; refinishing</h3>
         <p>Scratches to full panels, painted to your factory color and blended so the repair disappears.</p>
         <a class="btn btn-outline svc2__btn" href="#heroForm">Get an estimate <i class="ico"><svg aria-hidden="true"><use href="#i-arrow-right"/></svg></i></a>
       </article>
       <article class="svc2 reveal">
-        <div class="svc2__ring"><img src="images/work/galant.jpg" alt="White Mitsubishi Galant outside the Union Auto Body shop" width="400" height="400" loading="lazy" decoding="async"></div>
+        <div class="svc2__ring"><img src="images/services/restoration.jpg" alt="Glossy red front end of a restored Jeep Grand Cherokee" width="400" height="400" loading="lazy" decoding="async"></div>
         <h3>Restoration</h3>
         <p>Dents, rust and faded paint brought back to life, panel by panel.</p>
         <a class="btn btn-outline svc2__btn" href="#heroForm">Get an estimate <i class="ico"><svg aria-hidden="true"><use href="#i-arrow-right"/></svg></i></a>
       </article>
       <article class="svc2 reveal">
-        <div class="svc2__ring"><img src="images/work/durango-finished.jpg" alt="Black Dodge Durango with a straight, glossy front end after repair" width="924" height="857" loading="lazy" decoding="async"></div>
+        <div class="svc2__ring"><img src="images/services/frame.jpg" alt="Dodge Durango with a crushed hood and front end damage" width="777" height="518" loading="lazy" decoding="async"></div>
         <h3>Frame straightening</h3>
         <p>Precise measuring and pulling so your car tracks straight and drives safe again.</p>
         <a class="btn btn-outline svc2__btn" href="#heroForm">Get an estimate <i class="ico"><svg aria-hidden="true"><use href="#i-arrow-right"/></svg></i></a>
@@ -348,21 +354,45 @@
     <h3 class="gallery-subtitle reveal">From the shop floor</h3>
     <ul class="bento" id="galleryGrid">
       <li class="bento__item bento__item--big">
-        <button type="button" class="bento__tile bento__tile--big bento__tile--featured reveal" data-full="images/work/hrv-front.jpg" aria-label="Open photo 1 of 3: finished">
+        <button type="button" class="bento__tile bento__tile--big bento__tile--featured reveal" data-full="images/work/jeep.jpg" aria-label="Open photo 1 of 7: finished">
+          <img src="images/work/jeep.jpg" width="890" height="860" alt="Red Jeep Grand Cherokee with a glossy fresh paint finish" loading="lazy" decoding="async">
+          <span class="bento__zoom"><i class="ico"><svg aria-hidden="true"><use href="#i-zoom-in"/></svg></i></span><span class="bento__caption"><b>Finished</b>Jeep Grand Cherokee, fresh paint</span>
+        </button>
+      </li>
+      <li class="bento__item bento__item--tall">
+        <button type="button" class="bento__tile reveal" data-full="images/work/hrv-front.jpg" aria-label="Open photo 2 of 7: finished">
           <img src="images/work/hrv-front.jpg" width="658" height="777" alt="Gray Honda HR-V after repair, front three-quarter view" loading="lazy" decoding="async">
           <span class="bento__zoom"><i class="ico"><svg aria-hidden="true"><use href="#i-zoom-in"/></svg></i></span><span class="bento__caption"><b>Finished</b>Honda HR-V, back on the road</span>
         </button>
       </li>
       <li class="bento__item bento__item--tall">
-        <button type="button" class="bento__tile reveal" data-full="images/work/in-progress.jpg" aria-label="Open photo 2 of 3: in progress">
+        <button type="button" class="bento__tile reveal" data-full="images/work/in-progress.jpg" aria-label="Open photo 3 of 7: in progress">
           <img src="images/work/in-progress.jpg" width="657" height="776" alt="Silver car mid-repair with primer and masking tape on the front door" loading="lazy" decoding="async">
           <span class="bento__zoom"><i class="ico"><svg aria-hidden="true"><use href="#i-zoom-in"/></svg></i></span><span class="bento__caption"><b>In progress</b>Primer and masking before paint</span>
         </button>
       </li>
       <li class="bento__item bento__item--tall">
-        <button type="button" class="bento__tile reveal" data-full="images/work/honda-dent.jpg" aria-label="Open photo 3 of 3: before repair">
+        <button type="button" class="bento__tile reveal" data-full="images/work/honda-dent.jpg" aria-label="Open photo 4 of 7: before repair">
           <img src="images/work/honda-dent.jpg" width="1130" height="745" alt="Dented rear door and quarter panel on a silver Honda before repair" loading="lazy" decoding="async">
           <span class="bento__zoom"><i class="ico"><svg aria-hidden="true"><use href="#i-zoom-in"/></svg></i></span><span class="bento__caption"><b>Before repair</b>Rear door and quarter panel</span>
+        </button>
+      </li>
+      <li class="bento__item bento__item--tall">
+        <button type="button" class="bento__tile reveal" data-full="images/work/durango-finished.jpg" aria-label="Open photo 5 of 7: finished">
+          <img src="images/work/durango-finished.jpg" width="924" height="857" alt="Black Dodge Durango with a straight, glossy front end after repair" loading="lazy" decoding="async">
+          <span class="bento__zoom"><i class="ico"><svg aria-hidden="true"><use href="#i-zoom-in"/></svg></i></span><span class="bento__caption"><b>Finished</b>Dodge Durango, new front end</span>
+        </button>
+      </li>
+      <li class="bento__item bento__item--tall">
+        <button type="button" class="bento__tile reveal" data-full="images/work/galant.jpg" aria-label="Open photo 6 of 7: ready for pickup">
+          <img src="images/work/galant.jpg" width="952" height="775" alt="White Mitsubishi Galant outside the Union Auto Body shop" loading="lazy" decoding="async">
+          <span class="bento__zoom"><i class="ico"><svg aria-hidden="true"><use href="#i-zoom-in"/></svg></i></span><span class="bento__caption"><b>Ready</b>Mitsubishi Galant, out the door</span>
+        </button>
+      </li>
+      <li class="bento__item bento__item--tall">
+        <button type="button" class="bento__tile reveal" data-full="images/work/hrv-side.jpg" aria-label="Open photo 7 of 7: finished">
+          <img src="images/work/hrv-side.jpg" width="657" height="775" alt="Gray Honda HR-V side profile after repair" loading="lazy" decoding="async">
+          <span class="bento__zoom"><i class="ico"><svg aria-hidden="true"><use href="#i-zoom-in"/></svg></i></span><span class="bento__caption"><b>Finished</b>Honda HR-V, clean side panels</span>
         </button>
       </li>
     </ul>

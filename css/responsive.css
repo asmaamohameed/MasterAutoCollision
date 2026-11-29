@@ -34,6 +34,8 @@
   .bento{grid-template-columns:repeat(2,1fr);grid-auto-rows:130px;gap:10px}
   .bento__zoom{opacity:1;transform:scale(.85);width:38px;height:38px;font-size:16px;right:10px;bottom:10px}
   .bento__caption b{font-size:22px}
+  .bento__item--tall .bento__caption{left:12px;right:50px;bottom:12px;font-size:12px}
+  .bento__item--tall .bento__caption b{font-size:18px;margin-bottom:4px}
   .lightbox__stage{padding:0 8px}
   .lightbox__nav{width:40px;height:40px;font-size:18px;background:rgba(11,12,14,.6)}
   .lightbox__nav--prev{left:12px}

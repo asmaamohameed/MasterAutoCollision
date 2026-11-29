@@ -33,7 +33,7 @@ Hero with background video and estimate form, Services, Process, Our work (befor
 
 ## Before launch
 
-1. **Form:** create a free form at formspree.io and replace `YOUR_FORM_ID` in the form `action` in `index.html`. Until then the form shows a "please call us" message instead of sending.
+1. **Form:** create a form at formspree.io and replace `YOUR_FORM_ID` in the form `action` in `index.html`. Until then the form shows a "please call us" message instead of sending. The form has an optional photo field (`photos`, up to 5 images, 10 MB each): Formspree only accepts files on a paid plan (Personal or higher). On the free plan, remove the `.upload` block or submissions with photos will fail.
 2. **Email:** in the Contact section, replace `EMAIL_HERE` (twice) and remove `hidden` from that row.
 3. **Domain:** replace `unionautobody.com` with the real domain in `index.html` (canonical, Open Graph, JSON-LD), `sitemap.xml` and `robots.txt`.
 4. Hours may differ on holidays; update `index.html` (contact, footer, FAQ, JSON-LD) if they change.

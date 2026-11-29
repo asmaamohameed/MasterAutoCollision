@@ -93,3 +93,21 @@
 .lightbox__thumb.is-failed img{display:none}
 .form-error{margin-top:12px;font-size:14px;color:var(--accent-dk);font-weight:600}
 .form-error a{text-decoration:underline}
+
+/* ---------- Photo upload (estimate form) ---------- */
+.upload{position:relative}
+.upload__input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden}
+.upload__drop{display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px dashed rgba(255,255,255,.22);border-radius:12px;background:rgba(255,255,255,.03);cursor:pointer;transition:border-color .2s,background .2s}
+.upload__drop>.ico{flex:none;width:38px;height:38px;border-radius:10px;display:grid;place-items:center;background:rgba(225,6,0,.16);color:var(--accent-2);font-size:18px}
+.upload__text{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.3}
+.upload__text b{font-size:14.5px;font-weight:600;color:#fff}
+.upload__text small{font-size:12.5px;color:#9aa1ab}
+.upload__btn{flex:none;font-size:13px;font-weight:600;color:#fff;padding:7px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.2)}
+.upload__drop:hover,.upload.is-drag .upload__drop{border-color:var(--accent);background:rgba(225,6,0,.08)}
+.upload__input:focus-visible+.upload__drop{border-color:var(--accent);box-shadow:0 0 0 4px rgba(225,6,0,.18)}
+.upload__list{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.upload__list li{position:relative;width:56px;height:56px;border-radius:10px;overflow:hidden;background:#1C1F25}
+.upload__list img{width:100%;height:100%;object-fit:cover}
+.upload__clear{align-self:center;font:inherit;font-size:12.5px;color:#9aa1ab;background:none;border:0;cursor:pointer;text-decoration:underline;padding:4px}
+.upload__clear:hover{color:#fff}
+.upload__note{margin:8px 0 0;font-size:12.5px;color:var(--accent-2)}
