@@ -53,6 +53,11 @@
 .flip__hint i{transition:transform .25s}
 .flip:hover .flip__front .flip__hint i{transform:translateX(4px)}
 .flip__back .flip__hint{color:rgba(255,255,255,.8)}
+@media(hover:hover) and (pointer:fine){
+  .flip{cursor:default}
+  .flip:hover .flip__inner,.flip:focus-visible .flip__inner{transform:rotateY(180deg)}
+  .flip__back .flip__hint{display:none}
+}
 @media(prefers-reduced-motion:reduce){.flip__inner{transition:none}}
 
 /* ---------- Before / after slider ---------- */
