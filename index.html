@@ -192,7 +192,7 @@
 
     <div class="card-form" id="heroForm">
       <!-- NOTE: replace YOUR_FORM_ID with the Formspree form ID before launch (see README) -->
-      <form id="leadForm" name="estimate" method="POST" enctype="multipart/form-data" action="https://formspree.io/f/YOUR_FORM_ID">
+      <form id="leadForm" name="estimate" method="POST" action="https://formspree.io/f/YOUR_FORM_ID">
         <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" hidden>
         <div class="cf-head">
           <span class="cf-eyebrow">Repair estimate</span>
@@ -205,12 +205,6 @@
           <div class="field full"><input id="f-email" type="email" name="email" placeholder=" " autocomplete="email"><label for="f-email">Email (optional)</label></div>
           <div class="field full"><input id="f-vehicle" type="text" name="vehicle" placeholder=" "><label for="f-vehicle">Year / make / model</label></div>
           <div class="field full"><textarea id="f-msg" name="message" placeholder=" "></textarea><label for="f-msg">What happened? Insurance company? (optional)</label></div>
-          <div class="full upload">
-            <input id="f-photos" class="upload__input" type="file" name="photos" accept="image/*" multiple>
-            <label for="f-photos" class="upload__drop"><i class="ico"><svg aria-hidden="true"><use href="#i-camera"/></svg></i><span class="upload__text"><b>Add photos of the damage</b><small>Optional, up to 5. Helps us quote faster.</small></span><span class="upload__btn">Browse</span></label>
-            <ul class="upload__list" id="photoList" hidden></ul>
-            <p class="upload__note" id="photoNote" hidden></p>
-          </div>
           <div class="full"><button type="submit" class="btn btn-primary">Request my estimate <i class="ico"><svg aria-hidden="true"><use href="#i-arrow-right"/></svg></i></button></div>
         </div>
         <p class="cf-foot"><i class="ico"><svg aria-hidden="true"><use href="#i-phone"/></svg></i> Prefer to talk? Call <a href="tel:+14083864369">(408) 386-4369</a></p>
