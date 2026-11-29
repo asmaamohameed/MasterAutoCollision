@@ -46,7 +46,7 @@
   /* Mobile hero: video fills the first screen, copy sits centered at the bottom, form follows below */
   .hero{padding-top:64px;background:var(--ink)}
   .hero-bg,.hero-scrim{bottom:auto;height:100svh}
-  .hero-scrim{background:linear-gradient(180deg,rgba(11,12,14,.35) 0%,rgba(11,12,14,.2) 30%,rgba(11,12,14,.78) 62%,var(--ink) 100%)}
+  .hero-scrim{background:linear-gradient(180deg,rgba(11,12,14,.5) 0%,rgba(11,12,14,.25) 28%,rgba(11,12,14,.8) 60%,var(--ink) 100%)}
   .hero > .wrap{padding-top:0;padding-bottom:40px;gap:36px}
   .hero-copy{min-height:calc(100svh - 64px);display:flex;flex-direction:column;justify-content:flex-end;align-items:center;text-align:center;padding-bottom:28px}
   .hero h1{font-size:clamp(44px,13vw,58px);line-height:.98}

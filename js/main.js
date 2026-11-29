@@ -4,7 +4,7 @@
  */
 (function () {
   var C = window.Union || {};
-  var order = ['images', 'header', 'menu', 'forms', 'faq', 'anchors', 'formSpotlight', 'beforeAfter', 'gallery', 'reviews', 'animations'];
+  var order = ['images', 'heroVideo', 'header', 'menu', 'forms', 'faq', 'anchors', 'formSpotlight', 'beforeAfter', 'gallery', 'reviews', 'animations'];
 
   order.forEach(function (name) {
     try {

@@ -20,15 +20,16 @@ js/
   main.js               Starts every module, isolated so one error can't break the page
 images/
   logo.svg              Header/footer logo
-  hero.jpg              Hero background
+  hero.jpg              Spare hero photo (not used while the video is on)
   before-after/         Before/after pairs (name-before.jpg, name-after.jpg)
   work/                 "Around the shop" gallery photos
+videos/                 Hero video, compressed: desktop 1080p + mobile 720x1280 crop, with poster frames
 brand/, blueprint/, framer/, content/   Design assets from the Framer version (not used by the site)
 ```
 
 ## Page sections
 
-Hero with estimate form, Services, Process, Our work (before/after sliders + gallery), Reviews (real Google reviews, continuous loop), FAQ, Contact with map.
+Hero with background video and estimate form, Services, Process, Our work (before/after sliders + gallery), Reviews (real Google reviews, continuous loop), FAQ, Contact with map.
 
 ## Before launch
 
@@ -47,3 +48,8 @@ Hero with estimate form, Services, Process, Our work (before/after sliders + gal
 ## Deploying to Vercel
 
 Import the GitHub repo on vercel.com/new. No build settings needed (framework: Other, output: root).
+
+## Hero video
+
+`js/modules/hero-video.js` shows the poster instantly, then loads the portrait clip on phones (under 768px) or the 1080p clip on wider screens and fades it in. It is skipped on reduced motion, data saver and 2G (the poster stays), and pauses when the hero scrolls off screen or the tab is hidden.
+To swap the video, re-encode a new source into `videos/hero-desktop.mp4` (1920x1080) and `videos/hero-mobile.mp4` (720x1280, cropped around the action) plus a first-frame poster for each.

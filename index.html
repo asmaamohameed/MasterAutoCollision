@@ -110,7 +110,8 @@
 }
 </script>
 
-<link rel="preload" as="image" href="images/hero.jpg" fetchpriority="high">
+<link rel="preload" as="image" href="videos/hero-mobile-poster.jpg" media="(max-width: 767px)" fetchpriority="high">
+<link rel="preload" as="image" href="videos/hero-desktop-poster.jpg" media="(min-width: 768px)" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap">
@@ -162,8 +163,10 @@
 <section class="hero" id="estimate">
   <div class="hero-bg">
     <picture class="hero-poster">
-      <img src="images/hero.jpg" width="924" height="857" alt="Black Dodge Durango with a fresh, glossy finish after repair at Union Auto Body" fetchpriority="high" decoding="async">
+      <source media="(max-width: 767px)" srcset="videos/hero-mobile-poster.jpg" width="720" height="1280">
+      <img src="videos/hero-desktop-poster.jpg" width="1920" height="1080" alt="Technician polishing the paint on a black car" fetchpriority="high" decoding="async">
     </picture>
+    <video class="hero-video" id="heroVideo" muted loop playsinline disablepictureinpicture preload="none" aria-hidden="true" tabindex="-1" data-src-desktop="videos/hero-desktop.mp4" data-src-mobile="videos/hero-mobile.mp4"></video>
   </div>
   <div class="hero-scrim"></div>
   <div class="wrap">
@@ -502,6 +505,7 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
 <script src="js/modules/images.js" defer></script>
+<script src="js/modules/hero-video.js" defer></script>
 <script src="js/modules/header.js" defer></script>
 <script src="js/modules/menu.js" defer></script>
 <script src="js/modules/forms.js" defer></script>
