@@ -24,7 +24,6 @@
   .steps{grid-template-columns:1fr;gap:36px}
   .flip-grid{grid-template-columns:1fr;gap:16px}
   .svc2-grid{grid-template-columns:1fr;gap:48px}
-  .services2__title{font-size:38px;margin-bottom:40px}
   .svc2__ring{width:180px;height:180px}
   .flip__inner{min-height:230px}
   .flip__q{font-size:26px}
