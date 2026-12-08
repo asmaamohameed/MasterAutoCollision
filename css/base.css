@@ -1,19 +1,19 @@
-/* Union Auto Body | Design tokens, reset, typography, utilities */
+/* Master Auto Collision | Design tokens, reset, typography, utilities */
 
 :root{
   color-scheme:light dark;
-  --ink:#0B0C0E;
-  --primary:#121418;
-  --primary-2:#1C1F25;
-  --accent:#E10600;
-  --accent-2:#FF4A3D;
-  --accent-dk:#B30500;
-  --cream:#F1F2F4;
+  --ink:#0B1322;
+  --primary:#111B2C;
+  --primary-2:#1A2639;
+  --accent:#2E6DB4;
+  --accent-2:#7FB2EA;
+  --accent-dk:#1F4F86;
+  --cream:#EEF2F7;
   --paper:#FFFFFF;
   --line:rgba(0,0,0,.10);
   --line-dk:rgba(255,255,255,.10);
-  --muted:#5D636C;
-  --muted-dk:#A3A9B3;
+  --muted:#566173;
+  --muted-dk:#9EABBD;
   --shadow:0 18px 50px rgba(0,0,0,.14);
   --shadow-sm:0 8px 24px rgba(0,0,0,.10);
   --disp:'Anton',sans-serif;
@@ -25,7 +25,7 @@ html{scroll-behavior:smooth}
 body{font-family:var(--body);color:var(--ink);background:var(--paper);line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased;font-size:17px}
 img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
-.imgwrap{position:relative;overflow:hidden;background:linear-gradient(135deg,#1C1F25,#3a0d0b 60%,var(--accent-dk))}
+.imgwrap{position:relative;overflow:hidden;background:linear-gradient(135deg,#1A2639,#10284A 60%,var(--accent-dk))}
 .imgwrap img{width:100%;height:100%;object-fit:cover}
 .imgwrap .art{position:absolute;inset:0;width:100%;height:100%;z-index:0}
 .imgwrap img{position:relative;z-index:1}
@@ -43,7 +43,7 @@ section{position:relative}
 .dark .lead{color:var(--muted-dk)}
 .btn{display:inline-flex;background:transparent;align-items:center;gap:10px;font-weight:700;font-size:15px;padding:16px 26px;border-radius:6px;border:2px solid transparent;cursor:pointer;transition:transform .25s,background .25s,border-color .25s,color .25s;font-family:var(--body)}
 .btn-primary{background:var(--accent);color:#fff}
-.btn-primary:hover{background:#FF2A1F;transform:translateY(-2px)}
+.btn-primary:hover{background:#3A7FCB;transform:translateY(-2px)}
 .btn-ghost{border-color:rgba(255,255,255,.35);color:#fff}
 .btn-ghost:hover{border-color:#fff;transform:translateY(-2px)}
 .btn-dark{background:var(--ink);color:#fff}

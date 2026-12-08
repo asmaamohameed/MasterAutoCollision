@@ -5,9 +5,9 @@
  * keyboard all work. The first time a slider scrolls into view it nudges
  * left and right once to show it can be dragged.
  */
-window.Union = window.Union || {};
+window.Master = window.Master || {};
 
-window.Union.beforeAfter = {
+window.Master.beforeAfter = {
   init: function () {
     var sliders = document.querySelectorAll('.ba');
     if (!sliders.length) return;

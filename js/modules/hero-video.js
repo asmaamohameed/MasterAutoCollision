@@ -4,9 +4,9 @@
  * and fades in once it can play. Skipped on reduced motion, data saver
  * and 2G, where the poster stays.
  */
-window.Union = window.Union || {};
+window.Master = window.Master || {};
 
-window.Union.heroVideo = {
+window.Master.heroVideo = {
   init: function () {
     var video = document.getElementById('heroVideo');
     if (!video) return;

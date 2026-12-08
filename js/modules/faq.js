@@ -2,9 +2,9 @@
  * FAQ flip cards. With a mouse, hovering (or keyboard focus) turns a card over;
  * that part is pure CSS. On touch screens, tapping toggles it instead.
  */
-window.Union = window.Union || {};
+window.Master = window.Master || {};
 
-window.Union.faq = {
+window.Master.faq = {
   init: function () {
     var hover = window.matchMedia('(hover: hover) and (pointer: fine)');
     var cards = document.querySelectorAll('.flip');

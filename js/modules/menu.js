@@ -1,9 +1,9 @@
 /**
  * Full-screen mobile menu (hamburger), shown below 1280px.
  */
-window.Union = window.Union || {};
+window.Master = window.Master || {};
 
-window.Union.menu = {
+window.Master.menu = {
   init: function () {
     var menu = document.getElementById('mmenu');
     var openBtn = document.getElementById('burger');

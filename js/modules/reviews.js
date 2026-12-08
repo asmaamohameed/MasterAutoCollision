@@ -4,9 +4,9 @@
  * Pauses on hover or keyboard focus; reduced motion leaves a static,
  * swipeable row instead.
  */
-window.Union = window.Union || {};
+window.Master = window.Master || {};
 
-window.Union.reviews = {
+window.Master.reviews = {
   SECONDS_PER_CARD: 9,
 
   init: function () {

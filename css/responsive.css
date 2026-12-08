@@ -1,4 +1,4 @@
-/* Union Auto Body | Breakpoints: 1279 (nav), 1080 (tablet), 720 (mobile) */
+/* Master Auto Collision | Breakpoints: 1279 (nav), 1080 (tablet), 720 (mobile) */
 
 @media(max-width:1279px){
   .navlinks{display:none}
@@ -34,7 +34,7 @@
   .bento__item--tall .bento__caption{left:12px;right:50px;bottom:12px;font-size:12px}
   .bento__item--tall .bento__caption b{font-size:18px;margin-bottom:4px}
   .lightbox__stage{padding:0 8px}
-  .lightbox__nav{width:40px;height:40px;font-size:18px;background:rgba(11,12,14,.6)}
+  .lightbox__nav{width:40px;height:40px;font-size:18px;background:rgba(11,19,34,.6)}
   .lightbox__nav--prev{left:12px}
   .lightbox__nav--next{right:12px}
   .lightbox__figure img{max-height:calc(100vh - 260px)}
@@ -48,17 +48,20 @@
   /* Mobile hero: video fills the first screen, copy sits centered at the bottom, form follows below */
   .hero{padding-top:64px;background:var(--ink)}
   .hero-bg,.hero-scrim{bottom:auto;height:100svh}
-  .hero-scrim{background:linear-gradient(180deg,rgba(11,12,14,.3) 0%,rgba(11,12,14,.05) 30%,rgba(11,12,14,.75) 62%,var(--ink) 100%)}
+  .hero-scrim{background:linear-gradient(180deg,rgba(11,19,34,.45) 0%,rgba(11,19,34,.05) 22%,rgba(11,19,34,.55) 42%,rgba(11,19,34,.92) 64%,var(--ink) 86%)}
   .hero > .wrap{padding-top:0;padding-bottom:40px;gap:36px}
-  .hero-copy{min-height:calc(100svh - 64px);display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;text-align:left;padding-bottom:28px}
+  .hero-copy{min-height:calc(100svh - 64px);display:flex;flex-direction:column;justify-content:flex-end;align-items:center;text-align:center;padding-bottom:28px}
   .hero h1{font-size:clamp(44px,13vw,58px);line-height:.98}
-  .logo img{height:38px}
-  .hero-sub{font-size:16.5px;line-height:1.55;margin:16px 0 26px;max-width:34ch}
-  .hero-list,.hero-trust,.hero-ctas .btn-ghost{display:none}
-  .hero-ctas{width:100%}
+  .logo img{height:44px}
+  .hero-sub{font-size:16px;line-height:1.6;margin:16px auto 24px;max-width:33ch;color:#D7DFEA}
+  .hero-list{display:none}
+  .hero-ctas{width:100%;display:grid;gap:10px}
+  .hero-ctas .btn-ghost{width:100%;justify-content:center;padding:16px 24px;font-size:16px;border-radius:14px;border-width:1.5px;border-color:rgba(255,255,255,.22);background:rgba(255,255,255,.06);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+  .hero-trust{justify-content:center;gap:8px 16px;margin-top:20px;font-size:12.5px;color:#AEBACB}
+  .hero-trust i{color:var(--accent-2)}
   .float-call{opacity:0;transform:translateY(16px) scale(.9);pointer-events:none;transition:opacity .3s,transform .3s}
   .float-call.is-visible{opacity:1;transform:none;pointer-events:auto}
-  .hero-ctas .btn-primary{width:100%;justify-content:center;padding:19px 24px;font-size:16.5px;border-radius:14px;box-shadow:0 10px 30px rgba(225,6,0,.45)}
+  .hero-ctas .btn-primary{width:100%;justify-content:center;padding:19px 24px;font-size:16.5px;border-radius:14px;box-shadow:0 10px 30px rgba(46,109,180,.45)}
   .h2{font-size:34px}
   .svc-grid,.fcols{grid-template-columns:1fr}
   .reviews__track{--gap:14px}
@@ -69,4 +72,24 @@
   .fgrid{grid-template-columns:1fr}
   .svc .imgwrap{height:210px}
   .contact-map .map{height:300px}
+  /* Mobile: center headings and intro text in every section */
+  .label{justify-content:center}
+  .services > .wrap,.process > .wrap,.cf-head{text-align:center}
+  .lead{margin-left:auto;margin-right:auto}
+  .section-head{flex-direction:column;align-items:center;text-align:center;gap:18px}
+  .section-head__side{align-items:center}
+  .gallery-subtitle{text-align:center}
+  .actions{justify-content:center}
+  .svc-body{text-align:center}
+  .step{text-align:center}
+  .step p{margin:0 auto}
+  .contact .wrap > div:first-child{text-align:center}
+  .cinfo{max-width:none;text-align:left}
+  .ci{padding:14px 16px;gap:14px}
+  .ci__go{display:none}
+  .ci--link::after{content:"";flex:none;width:9px;height:9px;margin-right:4px;border-top:2px solid var(--accent);border-right:2px solid var(--accent);transform:rotate(45deg)}
+  .fbrand,footer .fcols > div{text-align:center}
+  footer .logo{justify-content:center}
+  .fbrand p{margin-left:auto;margin-right:auto}
+  .fbottom{justify-content:center;text-align:center}
 }

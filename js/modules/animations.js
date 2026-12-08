@@ -3,9 +3,9 @@
  * Content is never left hidden: if motion is reduced, GSAP is missing,
  * or anything throws, every .reveal element is shown immediately.
  */
-window.Union = window.Union || {};
+window.Master = window.Master || {};
 
-window.Union.animations = {
+window.Master.animations = {
   revealAll: function () {
     document.querySelectorAll('.reveal, .hero-word').forEach(function (el) {
       el.style.opacity = 1;

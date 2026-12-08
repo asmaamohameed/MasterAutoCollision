@@ -3,9 +3,9 @@
  * scroll-progress bar, and the floating call button, which on phones
  * waits until the hero CTA has scrolled away. Also fills the footer year.
  */
-window.Union = window.Union || {};
+window.Master = window.Master || {};
 
-window.Union.header = {
+window.Master.header = {
   init: function () {
     var header = document.getElementById('siteHeader');
     var progress = document.getElementById('progress');

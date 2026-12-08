@@ -4,9 +4,9 @@
  * "email" as the Reply-To address. On success the form is swapped for its
  * thank-you message; on failure an inline error asks the visitor to call.
  */
-window.Union = window.Union || {};
+window.Master = window.Master || {};
 
-window.Union.forms = {
+window.Master.forms = {
   wire: function (formId, successId, errorId) {
     var form = document.getElementById(formId);
     var success = document.getElementById(successId);

@@ -1,11 +1,11 @@
 {
-  "name": "Union Auto Body",
-  "short_name": "Union",
-  "description": "Auto body and collision repair in San Jose, CA",
+  "name": "Master Auto Collision",
+  "short_name": "Master",
+  "description": "Auto body and collision repair in Las Vegas, NV",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0E0F11",
-  "theme_color": "#0E0F11",
+  "background_color": "#0B1322",
+  "theme_color": "#0B1322",
   "icons": [
     { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }

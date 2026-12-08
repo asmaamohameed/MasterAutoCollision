@@ -2,9 +2,9 @@
  * Image fallbacks for photos inside .imgwrap: if a photo fails, try its
  * data-fallback once, then hide it so the illustrated background shows.
  */
-window.Union = window.Union || {};
+window.Master = window.Master || {};
 
-window.Union.images = {
+window.Master.images = {
   init: function () {
     document.querySelectorAll('.imgwrap img').forEach(function (img) {
       function onError() {

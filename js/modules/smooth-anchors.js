@@ -1,9 +1,9 @@
 /**
  * In-page links scroll natively with an offset for the fixed header.
  */
-window.Union = window.Union || {};
+window.Master = window.Master || {};
 
-window.Union.anchors = {
+window.Master.anchors = {
   HEADER_OFFSET: 80,
 
   init: function () {

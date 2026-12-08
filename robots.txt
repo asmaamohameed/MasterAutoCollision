@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-# Replace unionautobody.com with the real domain before launch
-Sitemap: https://unionautobody.com/sitemap.xml
+# Replace masterautocollision.com with the real domain before launch
+Sitemap: https://masterautocollision.com/sitemap.xml

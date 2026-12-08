@@ -5,9 +5,9 @@
  * the page does not scroll at all; if it is off screen (lower sections,
  * mobile) the page scrolls to it first. Reduced motion only focuses.
  */
-window.Union = window.Union || {};
+window.Master = window.Master || {};
 
-window.Union.formSpotlight = {
+window.Master.formSpotlight = {
   DURATION: 2300,
 
   init: function () {

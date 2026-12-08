@@ -5,9 +5,9 @@
  * thumbnails, keyboard and swipe. To add a photo, copy one <li> in
  * #galleryGrid; with 4 columns, 1 big tile plus 2, 6 or 10 tall tiles leaves no gaps.
  */
-window.Union = window.Union || {};
+window.Master = window.Master || {};
 
-window.Union.gallery = (function () {
+window.Master.gallery = (function () {
   var slides = [];
   var current = 0;
   var lastFocus = null;
