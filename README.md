@@ -3,8 +3,8 @@
 Marketing site for Master Auto Collision, 3015 Westwood Dr, Las Vegas, NV 89109 · (702) 381-0894.
 Hours: Mon to Fri 9 AM to 5:30 PM · Sat 9 AM to 2 PM · Sun closed (from Google Maps, Dec 2026).
 Static site (plain HTML, CSS and JavaScript, no build step). Works on Vercel or any regular host.
-Built on the same structure as the Union Auto Body site, with Master's logo, a calm steel-blue / navy palette and the Anton / Inter / JetBrains Mono fonts.
-Photos, reviews and shop details come from the shop's Google Maps listing.
+Built on the same structure as the Union Auto Body site, with the shop's own logo, its red, black and gray colors and the Anton / Inter / JetBrains Mono fonts.
+Photos come from the shop's Google Maps listing and Facebook page; reviews and shop details from Google Maps.
 
 ## Structure
 
@@ -21,7 +21,7 @@ js/
   modules/              One small module per feature, each exposes init()
   main.js               Starts every module, isolated so one error can't break the page
 images/
-  logo.svg              Header/footer logo (outlined paths, no font needed)
+  logo.svg              Header/footer logo (the shop's logo, vectorized; outlined paths)
   before-after/         Before/after pairs (name-before.jpg, name-after.jpg)
   work/                 "Around the shop" gallery photos
 videos/                 Hero video, compressed: desktop 1080p + mobile 720x1280 crop, with poster frames
@@ -40,10 +40,10 @@ Hero with background video and estimate form, Services, Process, Our work (befor
 
 ## Editing
 
-- **Gallery photos:** tiles are plain HTML inside `#galleryGrid`. The grid is 4 columns and fills with no gaps with 1 `big` tile plus 2, 6 or 10 `tall` tiles (currently 1 + 6).
+- **Gallery photos:** tiles are plain HTML inside `#galleryGrid`. The grid is 4 columns and fills with no gaps with 1 `big` tile plus 2, 6 or 10 `tall` tiles (currently 1 + 10).
 - **Before/after pairs:** add both photos to `images/before-after/` and copy one `<figure class="ba-card">`. Use `ba-card--square` (current), `ba-card--wide` or `ba-card--tall`.
 - **Reviews:** copied word for word from Google (5.0 from 57 reviews, Dec 2026). Add a review by copying one `<article class="t-card">`.
-- **Colors and fonts:** CSS variables at the top of `css/base.css` (accent `#2E6DB4`, light accent `#7FB2EA`, navy ink `#0B1322`).
+- **Colors and fonts:** CSS variables at the top of `css/base.css` (accent `#E3101B`, light accent `#FF4A50`, ink `#0B0B0D`).
 
 ## Deploying to Vercel
 
