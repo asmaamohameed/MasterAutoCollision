@@ -22,12 +22,9 @@ js/
   main.js               Starts every module, isolated so one error can't break the page
 images/
   logo.svg              Header/footer logo (outlined paths, no font needed)
-  hero.jpg              Spare hero photo (not used while the video is on)
   before-after/         Before/after pairs (name-before.jpg, name-after.jpg)
   work/                 "Around the shop" gallery photos
 videos/                 Hero video, compressed: desktop 1080p + mobile 720x1280 crop, with poster frames
-brand/                  Logo for dark and light backgrounds, and the M badge on its own
-blueprint/, framer/, content/   Design assets from the Framer version (not used by the site)
 ```
 
 ## Page sections
